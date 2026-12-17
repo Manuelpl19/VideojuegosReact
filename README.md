@@ -2,6 +2,8 @@
 
 Una **Single Page Application (SPA)** moderna desarrollada con React que permite a los usuarios explorar, buscar y filtrar una inmensa base de datos de videojuegos en tiempo real, consumiendo una API pública externa.
 
+🔗 **[VER DEMO EN VIVO](https://videojuegosreact.netlify.app/)**
+
 Este proyecto demuestra el dominio de conceptos clave de React como el ciclo de vida de componentes, Hooks, React Router y el manejo de datos asíncronos.
 
 ## ✨ Funcionalidades Principales
